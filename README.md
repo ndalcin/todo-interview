@@ -100,15 +100,4 @@ The following are **not** required:
 
 ---
 
-### Suggested Approach
-
-| Time | Focus |
-|------|-------|
-| 0:00 – 0:10 | Read requirements, ask clarifying questions, plan your approach |
-| 0:10 – 0:25 | Stand up the backend API with all four endpoints + basic validation |
-| 0:25 – 0:40 | Build the frontend: fetch data, render list, wire up add/toggle/delete |
-| 0:40 – 0:45 | End-to-end test: confirm UI mutations correctly update backend state |
-
----
-
 *Good luck — and remember, we're your collaborators today, not just evaluators. Feel free to think out loud.*
